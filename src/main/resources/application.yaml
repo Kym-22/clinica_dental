@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: clinicadental
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/clinica_dental
+    username: postgres
+    password: mysecretpassword
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
